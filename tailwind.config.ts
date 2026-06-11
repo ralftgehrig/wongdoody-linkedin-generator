@@ -8,9 +8,15 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        barlow: ["var(--font-barlow)", "sans-serif"],
+      },
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        navy: "#060d24",
+        teal: "#4FC3E8",
+        green: "#7EFFD4",
+        surface: "#111111",
+        border: "#1f1f1f",
       },
     },
   },
